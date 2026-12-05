@@ -1,0 +1,23 @@
+# Secrets: never bake these into an image. Pass them at runtime instead
+# (docker run -e ANTHROPIC_API_KEY=..., or your host's secret store).
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+**/*.pem
+**/*.key
+
+# Not needed at runtime
+.venv
+venv/
+.git
+.gitignore
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+.ruff_cache
+tests/
+docs/
+scripts/
+requirements-dev.txt
